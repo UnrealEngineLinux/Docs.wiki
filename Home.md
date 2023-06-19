@@ -86,6 +86,9 @@ The file required to edit is `~/.config/Epic/UnrealEngineLauncher/LauncherInstal
 `.debug` files are used when you want to actually attach a debugger to the server
 
 
+# other
+
+[Integrating third-party libraries as Unreal Engine plugins](https://pgaleone.eu/2023/06/18/unreal-engine-third-party-linux-sysroot-dependencies/)
 
 
 ***
