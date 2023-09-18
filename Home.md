@@ -93,15 +93,3 @@ as an alternative you can associate your project with a specific engine installa
 
 [Integrating third-party libraries as Unreal Engine plugins](https://pgaleone.eu/2023/06/18/unreal-engine-third-party-linux-sysroot-dependencies/)
 
-
-***
-
-
-```
-This wiki serves as troubleshooting helper for users of Unreal Engine / UEFN, and is not associated with Epic Games.
-
-Epic, Epic Games, the Epic Games logo, Fortnite, the Fortnite logo, Unreal, Unreal Engine, the Unreal Engine logo, Unreal Tournament, 
-and the Unreal Tournament logo are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. 
-
-Other brands or product names are the trademarks of their respective owners.
-```
