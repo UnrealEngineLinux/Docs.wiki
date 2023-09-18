@@ -78,7 +78,7 @@ The file required to edit is `~/.config/Epic/UnrealEngineLauncher/LauncherInstal
 }
 ```
 
-as an alternative you can use a relative path to associate your project with a specific engine installation:
+as an alternative you can associate your project with a specific engine installation by providing it's path:
 ![](https://github.com/UnrealEngineLinux/Docs/blob/main/Images/EngineAssociationByRelativePath.png?raw=true)
 
 
