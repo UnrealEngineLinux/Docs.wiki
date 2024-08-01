@@ -19,8 +19,11 @@ If you are unable to login due to special characters in username/password use a 
 ### building the project for editor (also fixes: Missing Modules error)
 `<PATH TO UE>/Engine/Build/BatchFiles/Linux/Build.sh Linux Development -Project=<PATH TO PROJECTS>/<ProjectName>/<ProjectName>.uproject -TargetType=Editor`
 
-### building a specific plugin
+### building a specific plugin (for distribution)
 `<PATH TO UE>/Engine/Build/BatchFiles/RunUAT.sh BuildPlugin -Plugin=<path to .uplugin> -Package=<output path for compiled plugin>`
+
+### (re-)building a specific module (note that this takes the module name as argument, not the plugin name!)
+`<PATH TO UE>/Engine/Build/BatchFiles/Linux/Build.sh -Target="UnrealEditor Linux DebugGame" -WaitMutex -Module="ModuleName"`
 
 ### compiling all blueprints
 `<PATH TO UE>/Engine/Binaries/Linux/UE4Editor-Cmd <PATH TO PROJECTS>/<ProjectName>/<ProjectName>.uproject -run=CompileAllBlueprints`
